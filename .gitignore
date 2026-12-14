@@ -1,0 +1,6 @@
+# Prywatne dane – nigdy do publicznego repozytorium
+trening-kopia-*.json
+*.json
+!manifest.webmanifest
+.env
+*.log
